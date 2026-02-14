@@ -11,7 +11,7 @@ O projeto está organizado da seguinte forma:
 - **output/**: Contém os dados processados e limpos, prontos para a análise.
 - **generated_files/**: Contém arquivos gerados durante o processo de coleta de dados.
 - **output_exploration/**: Contém os resultados da análise exploratória, como gráficos e planilhas.
-- **old_stuff/**: Contém arquivos antigos e de backup.
+- **docs/**: Documentação. Inclui um dicionário de variáveis dos bancos de dados criados no projeto após o cruzamento e processamento dos dados de origem.
 
 ## Notebooks Principais
 
