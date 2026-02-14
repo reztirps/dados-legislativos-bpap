@@ -15,8 +15,8 @@ O projeto está organizado da seguinte forma:
 
 ## Notebooks Principais
 
-- **bills_clean.ipynb**: Realiza a limpeza e o cruzamento dos dados legislativos da base BPAP com os dados obtidos das APIs da Câmara e do Senado. Os dados de entrada estão na pasta `input` e os dados de saída são salvos na pasta `output`.
-- **exploration_clean.ipynb**: Este notebook utiliza os dados processados pelo `bills_clean.ipynb` para realizar uma análise exploratória e gerar gráficos para o artigo "O fortalecimento do Congresso e a formulação de leis no Brasil pós-redemocratização".
+- **bills.ipynb**: Realiza a limpeza e o cruzamento dos dados legislativos da base BPAP com os dados obtidos das APIs da Câmara e do Senado. Os dados de entrada estão na pasta `input` e os dados de saída são salvos na pasta `output`.
+- **exploration.ipynb**: Este notebook utiliza os dados coletados e processados pelo `bills.ipynb` para realizar uma análise exploratória e gerar gráficos e tabelas para o artigo "O fortalecimento do Congresso e a formulação de leis no Brasil pós-redemocratização".
 - **lexml.ipynb**: Este notebook era utilizado para a coleta de dados do LexML. Atualmente, a API do LexML não está mais funcional, e os dados são coletados por meio de raspagem de dados.
 
 ## Como Executar o Projeto
