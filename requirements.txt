@@ -1,0 +1,10 @@
+
+pandas
+numpy
+requests
+beautifulsoup4
+urllib3
+scipy
+seaborn
+matplotlib
+openpyxl
